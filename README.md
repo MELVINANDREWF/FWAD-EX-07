@@ -28,7 +28,8 @@ PROGRAM
 
 OUTPUT
 
-<img width="1920" height="1080" alt="Screenshot 2026-12-17 102705" src="https://github.com/user-attachments/assets/f81b857b-b96a-427c-90bd-d014a326636a" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 103246" src="https://github.com/user-attachments/assets/2f2692ba-657b-4587-975f-268d09697e22" />
+
 
 
 RESULT
