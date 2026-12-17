@@ -28,5 +28,8 @@ PROGRAM
 
 OUTPUT
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 102705" src="https://github.com/user-attachments/assets/f81b857b-b96a-427c-90bd-d014a326636a" />
+
+
 RESULT
 Thus the program for creating different shapes using HTML5 Canvas graphics is successfully executed.
